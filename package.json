@@ -1,0 +1,17 @@
+{
+  "name": "antigravity-generative-ui",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sandboxed SEP-1865 MCP App plugin for interactive inline widgets and side-pane dashboards in Antigravity.",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^1.7.5",
+    "@modelcontextprotocol/sdk": "^1.27.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.0"
+  }
+}

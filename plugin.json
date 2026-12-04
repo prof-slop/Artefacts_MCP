@@ -1,0 +1,11 @@
+{
+  "name": "generative-ui",
+  "displayName": "Generative UI",
+  "version": "1.0.0",
+  "description": "Interactive inline chat widgets and side-pane dashboards (Three.js WebGL2, Plotly 3D, JSXGraph, Chart.js, jStat, D3, Mermaid, KaTeX) powered by a sandboxed SEP-1865 MCP App — zero Electron CSP patching required.",
+  "suggestedPrompts": [
+    "Visualize a 3D interactive torus-knot manifold with adjustable parameters",
+    "Plot an interactive 2D linear algebra projection with a draggable vector",
+    "Compare normal vs Student-t distributions with a live degrees-of-freedom slider"
+  ]
+}

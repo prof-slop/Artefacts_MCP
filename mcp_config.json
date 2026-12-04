@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "generative_ui": {
+      "command": "node",
+      "args": ["${PLUGIN_ROOT}/server.mjs"],
+      "env": {
+        "GENUI_DATA_DIR": "${PLUGIN_DATA}"
+      }
+    }
+  }
+}
